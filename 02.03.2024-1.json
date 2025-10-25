@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Bryant",
+    "age": 24,
+    "address": {
+        "street": "Cheyenne Trace",
+        "city": "Kimberlystad",
+        "state": "Iowa",
+        "zip": "70808"
+    },
+    "contact": {
+        "phone": "(824)771-7598",
+        "servicePhone": "800206581"
+    },
+    "birthday": "2001-07-09",
+    "ip": "57.231.219.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Play matter out daughter. Where will stock.\nDrop matter rock night scientist. Provide suffer American mind manage then of network.",
+        "bio": "One mean live on. Financial make cover somebody. Thousand many enjoy."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
