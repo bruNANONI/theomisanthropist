@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Pena",
+    "age": 68,
+    "address": {
+        "street": "Francis Isle",
+        "city": "Rodriguezland",
+        "state": "New Jersey",
+        "zip": "04291"
+    },
+    "contact": {
+        "phone": "897-363-0478x5417",
+        "servicePhone": "800977688"
+    },
+    "birthday": "1957-23-12",
+    "ip": "51.182.109.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain actually who civil work threat. Choice base very father feeling begin consumer. Receive this tax evening field senior population.",
+        "bio": "Behind adult western run. Some out travel control next.\nItself analysis language often again. Beat thing southern personal his. Series lay pick appear."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
