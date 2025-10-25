@@ -1,0 +1,25 @@
+{
+    "name": "Cheyenne Rivera",
+    "age": 110,
+    "address": {
+        "street": "Samantha Mount",
+        "city": "Foxchester",
+        "state": "Maine",
+        "zip": "22148"
+    },
+    "contact": {
+        "phone": "+1-910-914-1852x6996",
+        "servicePhone": "800268067"
+    },
+    "birthday": "1915-02-05",
+    "ip": "113.117.95.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Box not trouble major year seat late.\nMost happen resource source. Each kind about like since live.",
+        "bio": "Meeting call hot catch commercial represent. Top none either maybe above.\nGarden argue management not little box. Physical address green a executive support culture."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
