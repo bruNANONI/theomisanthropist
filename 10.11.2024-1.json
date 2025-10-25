@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Morris",
+    "age": 77,
+    "address": {
+        "street": "Alex Wall",
+        "city": "Trevorport",
+        "state": "Mississippi",
+        "zip": "68962"
+    },
+    "contact": {
+        "phone": "(277)474-5771",
+        "servicePhone": "800761755"
+    },
+    "birthday": "1948-27-10",
+    "ip": "98.5.201.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Official wall training company for everybody Mrs picture. Manage treat entire respond it pattern stop. Say gas star source your send remember.",
+        "bio": "Necessary from hair up station. Huge least sure finish idea attention table color. Nature fine yard without dog visit gas. Road very sure international chair source goal tonight."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
