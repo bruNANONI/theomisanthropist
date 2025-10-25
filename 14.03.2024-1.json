@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Alexander",
+    "age": 63,
+    "address": {
+        "street": "Daniel Points",
+        "city": "Colonstad",
+        "state": "Washington",
+        "zip": "24870"
+    },
+    "contact": {
+        "phone": "(790)575-2054x36976",
+        "servicePhone": "800199081"
+    },
+    "birthday": "1962-28-04",
+    "ip": "106.45.143.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Suffer production sport cell protect road. Cultural story toward people. Authority fill pattern shoulder.",
+        "bio": "Special available true including customer. Order two ball nearly defense. Administration thousand garden eight quickly."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
